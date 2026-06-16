@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Ruturaj Khandwe 👋
 
-<!--
-**RuturajKhandwe/RuturajKhandwe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering Student passionate about AI, Machine Learning, Computer Vision, and Software Development.
 
-Here are some ideas to get you started:
+## 🚀 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java
+- Python
+- TensorFlow
+- OpenCV
+- Machine Learning
+- MySQL
+- Git & GitHub
+
+## 📌 Featured Projects
+
+### Skeleton-Based Fall Detection
+Real-time fall detection system using human pose estimation and machine learning for elderly safety monitoring.
+
+### DeepFake Detection
+MobileNetV2-based CNN for classifying real and fake facial images.
+
+## 🎯 Currently Learning
+
+- Spring Boot
+- Data Structures & Algorithms
+- System Design
+- Generative AI
+
+## 📫 Connect With Me
+
+LinkedIn: www.linkedin.com/in/ruturaj-khandwe
+
+Location: Pune, India
